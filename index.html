@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Jagtap | IT Learning Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Atharva Jagtap</h1>
+            <p class="subtitle">Information Technology Department | 2nd Year | 3rd Semester</p>
+        </div>
+    </header>
+
+    <section class="about container">
+        <h2>About Me</h2>
+        <p>
+            Hi! I'm <strong>Atharva Jagtap</strong>, an IT student currently in my <strong>2nd Year (3rd Semester)</strong>.  
+            I’m passionate about software development, programming logic, and database systems.  
+            This blog highlights my learning journey in three essential subjects: <strong>Data Structures & Algorithms</strong>, <strong>DBMS</strong>, and <strong>Java Programming</strong>.
+        </p>
+    </section>
+
+    <section class="subjects container">
+        <h2>Subjects Overview</h2>
+
+        <!-- DSA -->
+        <div class="subject">
+            <h3>💻 Data Structures & Algorithms (DSA)</h3>
+            <p>
+                DSA forms the foundation of efficient programming. It teaches how to store, organize, and process data optimally.  
+                Algorithms are step-by-step procedures that solve problems efficiently, while data structures organize the data used in those algorithms.
+            </p>
+
+            <h4>🧠 What You Learn:</h4>
+            <ul>
+                <li><strong>Data Structures:</strong> Arrays, Linked Lists, Stacks, Queues, Trees, Graphs.</li>
+                <li><strong>Algorithms:</strong> Searching (Binary Search), Sorting (Merge Sort, Quick Sort), Recursion.</li>
+                <li><strong>Complexity:</strong> Learn time and space analysis using Big O notation.</li>
+            </ul>
+
+            <h4>💡 Example Code (C++)</h4>
+            <pre><code>
+// Binary Search Example
+#include <iostream>
+using namespace std;
+int binarySearch(int arr[], int n, int key) {
+    int low = 0, high = n - 1;
+    while(low <= high) {
+        int mid = (low + high) / 2;
+        if(arr[mid] == key) return mid;
+        else if(arr[mid] < key) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}
+
+int main() {
+    int arr[] = {2, 4, 6, 8, 10};
+    int key = 8;
+    int result = binarySearch(arr, 5, key);
+    if(result != -1)
+        cout << "Element found at index " << result;
+    else
+        cout << "Element not found.";
+    return 0;
+}
+            </code></pre>
+
+            <p><em>Applications:</em> Used in operating systems, compilers, databases, AI pathfinding, and software optimization.</p>
+        </div>
+
+        <!-- DBMS -->
+        <div class="subject">
+            <h3>🗄 Database Management System (DBMS)</h3>
+            <p>
+                DBMS is a system software that manages data efficiently and provides a way for users and applications to interact with it.  
+                It ensures secure storage, retrieval, and manipulation of data using <strong>SQL (Structured Query Language)</strong>.
+            </p>
+
+            <h4>🧠 What You Learn:</h4>
+            <ul>
+                <li><strong>Database Design:</strong> Tables, keys, constraints, normalization.</li>
+                <li><strong>SQL Operations:</strong> Create, Insert, Update, Delete, and Query data.</li>
+                <li><strong>Relationships:</strong> One-to-one, one-to-many, and many-to-many via foreign keys.</li>
+                <li><strong>Transactions:</strong> Ensures ACID properties (Atomicity, Consistency, Isolation, Durability).</li>
+            </ul>
+
+            <h4>💡 Example Code (SQL)</h4>
+            <pre><code>
+-- Create and use a simple student database
+CREATE TABLE Students (
+    ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Marks INT,
+    Department VARCHAR(30)
+);
+
+INSERT INTO Students VALUES (1, 'Atharva', 89, 'IT');
+INSERT INTO Students VALUES (2, 'Vedant', 78, 'CSE');
+
+SELECT Name, Marks FROM Students WHERE Marks > 80;
+UPDATE Students SET Marks = 90 WHERE Name = 'Atharva';
+            </code></pre>
+
+            <p><em>Applications:</em> Banking systems, e-commerce platforms, hospital management, and any software involving large datasets.</p>
+        </div>
+
+        <!-- Java -->
+        <div class="subject">
+            <h3>☕ Java Programming</h3>
+            <p>
+                Java is a powerful, object-oriented, and platform-independent language used across web, mobile, and enterprise applications.  
+                It follows the principle of <strong>"Write Once, Run Anywhere"</strong> — meaning code written in Java runs on any device that has the Java Virtual Machine (JVM).
+            </p>
+
+            <h4>🧠 What You Learn:</h4>
+            <ul>
+                <li><strong>Object-Oriented Concepts:</strong> Classes, Objects, Inheritance, Polymorphism, Abstraction, Encapsulation.</li>
+                <li><strong>Core Syntax:</strong> Loops, Conditions, Methods, Arrays.</li>
+                <li><strong>Exception Handling:</strong> Try-catch blocks for safe error control.</li>
+                <li><strong>Advanced Java:</strong> Servlets, JDBC, and frameworks like Spring and Hibernate.</li>
+            </ul>
+
+            <h4>💡 Example Code (Java)</h4>
+            <pre><code>
+// Simple Java Class Example
+class Student {
+    String name;
+    int marks;
+
+    // Constructor
+    Student(String n, int m) {
+        name = n;
+        marks = m;
+    }
+
+    void display() {
+        System.out.println("Name: " + name + ", Marks: " + marks);
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student("Atharva", 90);
+        s1.display();
+    }
+}
+            </code></pre>
+
+            <p><em>Applications:</em> Android development, web apps, game engines, data analysis, and backend systems.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Atharva Jagtap | Designed with ❤ using HTML & CSS</p>
+        </div>
+    </footer>
+</body>
+</html>
